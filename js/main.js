@@ -2,7 +2,7 @@ import { INITIAL_URLS } from './constants.js';
 import { renderImage } from './gallery.js';
 
 const init = () => {
-  const gallery = document.querySelector('#simple_js_gallery');
+  const gallery = document.querySelector('#gallery');
   const btn = document.querySelector('.btn');
   const input = document.querySelector('input');
 

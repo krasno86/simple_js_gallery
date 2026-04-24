@@ -22,7 +22,8 @@ export const renderImage = (container, url) => {
     () => {
       const pEl = document.createElement('p');
       pEl.className = 'error-message';
-      pEl.textContent = `Image ${url} not found`;
+      pEl.style.color = 'red';
+      pEl.textContent = `Image with url: ${url} - not found`;
       container.append(pEl);
     },
     { once: true },
